@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScopeMirror — Project Reality Engine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,500;0,600;0,700;1,400&family=Recursive:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="draft-grid">
+
+  <!-- =========================================================
+       VIEW 1: FRONT PORTAL & FREELANCER LOGIN
+       ========================================================= -->
+  <div id="portal-view" class="portal-shell">
+    <main class="portal-card reveal-panel">
+      <!-- Left Half: Editorial Drafting Story & Animated SVG Alignment Diagram -->
+      <section class="portal-story" aria-label="ScopeMirror overview">
+        <div>
+          <div class="portal-kicker-row">
+            <span class="portal-kicker">Project Reality Engine</span>
+          </div>
+          <h1 class="portal-title">ScopeMirror</h1>
+          <p class="portal-lead">
+            Don't just agree on what to build. Agree on how to successfully deliver it.
+          </p>
+
+          <div class="domain-badges" aria-label="Supported freelance domains">
+            <span class="stamp">
+              <span class="stamp-dot" style="background: var(--color-secondary);" aria-hidden="true"></span>
+              Architecture &amp; Interiors
+            </span>
+            <span class="stamp">
+              <span class="stamp-dot" style="background: var(--color-primary);" aria-hidden="true"></span>
+              Web &amp; Software
+            </span>
+            <span class="stamp">
+              <span class="stamp-dot" style="background: var(--color-warning);" aria-hidden="true"></span>
+              Creative &amp; Brand
+            </span>
+          </div>
+        </div>
+
+        <div class="illustration-box">
+          <svg viewBox="0 0 560 240" width="100%" role="img" aria-label="Animated drafting diagram showing What the Client Pictures and What the Builder Pictures snapping into alignment">
+            <g class="anim-grid" stroke="#DDD6C8" stroke-width="0.75">
+              <line x1="20" y1="40" x2="540" y2="40" stroke-dasharray="3 3"></line>
+              <line x1="20" y1="120" x2="540" y2="120" stroke-dasharray="3 3"></line>
+              <line x1="20" y1="200" x2="540" y2="200" stroke-dasharray="3 3"></line>
+              <line x1="140" y1="16" x2="140" y2="224" stroke-dasharray="3 3"></line>
+              <line x1="280" y1="16" x2="280" y2="224" stroke-dasharray="4 2"></line>
+              <line x1="420" y1="16" x2="420" y2="224" stroke-dasharray="3 3"></line>
+            </g>
+
+            <g stroke="#69645A" stroke-width="1">
+              <line x1="150" y1="22" x2="410" y2="22"></line>
+              <line x1="150" y1="17" x2="150" y2="27"></line>
+              <line x1="410" y1="17" x2="410" y2="27"></line>
+            </g>
+            <text x="280" y="16" text-anchor="middle" fill="#69645A" font-family="Spline Sans Mono, monospace" font-size="10">30 EFFORT PTS · BASELINE</text>
+
+            <g class="anim-client">
+              <rect x="165" y="54" width="210" height="126" rx="2" fill="#FBF2DF" fill-opacity="0.78" stroke="#9A6315" stroke-width="1.5" stroke-dasharray="5 3"></rect>
+              <text x="177" y="74" fill="#5F3B09" font-family="Spline Sans Mono, monospace" font-size="10" font-weight="600">WHAT THE CLIENT PICTURES</text>
+              <text x="177" y="96" fill="#4D4A42" font-family="Recursive, sans-serif" font-size="11">“Spacious modern layout”</text>
+              <text x="177" y="114" fill="#4D4A42" font-family="Recursive, sans-serif" font-size="11">“Add a home office later”</text>
+              <line x1="177" y1="128" x2="355" y2="128" stroke="#9A6315" stroke-width="0.75"></line>
+              <text x="177" y="146" fill="#5F3B09" font-family="Spline Sans Mono, monospace" font-size="10">UNCONFIRMED ASSUMPTIONS</text>
+            </g>
+
+            <g class="anim-builder">
+              <rect x="185" y="64" width="210" height="126" rx="2" fill="#E2EFEF" fill-opacity="0.74" stroke="#1F6E6C" stroke-width="1.5"></rect>
+              <text x="197" y="84" fill="#114240" font-family="Spline Sans Mono, monospace" font-size="10" font-weight="600">WHAT THE BUILDER PICTURES</text>
+              <text x="197" y="106" fill="#1C1B18" font-family="Recursive, sans-serif" font-size="11">Load-bearing wall: Fixed</text>
+              <text x="197" y="124" fill="#1C1B18" font-family="Recursive, sans-serif" font-size="11">Home Office = +6 pts trade-off</text>
+              <line x1="197" y1="138" x2="375" y2="138" stroke="#1F6E6C" stroke-width="0.75"></line>
+              <text x="197" y="156" fill="#114240" font-family="Spline Sans Mono, monospace" font-size="10">STRUCTURAL &amp; SCOPE REALITY</text>
+            </g>
+
+            <circle cx="280" cy="122" r="5" fill="#FCFBF7" stroke="#1C1B18" stroke-width="1.5"></circle>
+            <circle cx="280" cy="122" r="1.5" fill="#A8442C"></circle>
+          </svg>
+        </div>
+
+        <p class="portal-tagline">“Same words. Same meaning. Before the work begins.”</p>
+      </section>
+
+      <!-- Right Half: Lightweight Local Sign-In Form -->
+      <section class="portal-login" aria-label="Freelancer local sign-in">
+        <div>
+          <span class="portal-login-kicker">Studio Access</span>
+          <h2 class="portal-login-title">Freelancer Studio Sign-In</h2>
+          <p class="portal-login-desc">Enter your studio details or launch immediately with multi-domain sample clients preloaded.</p>
+        </div>
+
+        <form id="portal-login-form" class="form-stack">
+          <div class="form-row-2">
+            <div class="field">
+              <label for="login-name">Freelancer Name</label>
+              <input id="login-name" class="input" type="text" value="Elena Vance" required placeholder="e.g., Elena Vance">
+            </div>
+            <div class="field">
+              <label for="login-role">Studio / Role</label>
+              <input id="login-role" class="input" type="text" value="Vance Studio · Principal" required placeholder="e.g., Design Studio">
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; padding: 11px 16px;">
+            Enter Studio Workspace
+          </button>
+        </form>
+
+        <div class="divider-line">Or instant demo</div>
+
+        <button type="button" id="quick-demo-btn" class="btn btn-demo">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
+          <span>Quick Demo Login</span>
+        </button>
+
+        <div class="local-privacy-note">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2" style="flex-shrink:0; margin-top:1px;" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          <span>
+            Saved locally in your browser.
+          </span>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- =========================================================
+       VIEW 2: 4-ZONE STUDIO WORKSPACE
+       ========================================================= -->
+  <div id="workspace-view" class="workspace-shell hidden">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" id="btn-toggle-left" class="btn btn-secondary btn-sm" aria-label="Toggle client sidebar" aria-expanded="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Clients</span>
+        </button>
+        <span class="topbar-brand">ScopeMirror</span>
+      </div>
+
+      <div class="topbar-right">
+        <button type="button" id="btn-ai-settings" class="btn btn-secondary btn-sm" title="Connect Google Gemini or local AI">
+          Connect Gemini AI
+        </button>
+        <span id="local-save-pill" class="stamp stamp-success hide-sm">
+          <span class="stamp-dot" style="background: var(--color-success);" aria-hidden="true"></span>
+          <span id="local-save-text">Saved locally</span>
+        </span>
+        <button type="button" id="btn-top-reset" class="btn btn-secondary btn-sm hide-sm hidden" aria-hidden="true">Reset Demo Data</button>
+        <button type="button" id="btn-toggle-right" class="btn btn-secondary btn-sm" aria-label="Toggle signals and Co-Pilot panel" aria-expanded="true">
+          <span>Signals &amp; Co-Pilot</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+            <line x1="15" y1="3" x2="15" y2="21"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div id="drawer-backdrop" class="drawer-backdrop hidden"></div>
+
+    <div class="workspace-grid">
+      <!-- ZONE 1: LEFT SIDEBAR (Clients & Scenarios) -->
+      <aside id="left-sidebar" class="sidebar-left" aria-label="Clients and scenarios">
+        <div class="sidebar-scroll">
+          <div class="profile-card">
+            <div style="min-width: 0;">
+              <p id="freelancer-display-name" class="profile-name">Elena Vance</p>
+              <p id="freelancer-display-meta" class="profile-meta">Vance Studio · Architecture</p>
+            </div>
+            <button type="button" id="btn-sign-out" class="btn btn-secondary btn-xs" title="Switch Profile / Sign Out">
+              Sign Out
+            </button>
+          </div>
+
+          <div class="field">
+            <label for="client-search" class="section-kicker">Active Client Threads</label>
+            <input id="client-search" class="input" type="search" placeholder="Filter clients...">
+          </div>
+
+          <div id="client-list-items" class="client-list"></div>
+        </div>
+
+        <div class="sidebar-footer">
+          <button type="button" id="btn-open-new-client" class="btn btn-primary" style="width: 100%;">
+            + New Client Request
+          </button>
+          <button type="button" id="btn-sidebar-reset" class="btn btn-secondary btn-sm" style="width: 100%;">
+            Reset Demo Data
+          </button>
+        </div>
+      </aside>
+
+      <!-- ZONE 2: CENTER WORKSPACE + BOTTOM DOCKED REPLY COMPOSER -->
+      <main class="center-main">
+        <!-- Client Header, Mode Switcher, and Raw Message Box -->
+        <section class="sheet-card">
+          <div class="project-header-top">
+            <div style="min-width: 0;">
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+                <h1 id="active-project-title" class="project-title">Rohan Mehta — 2BHK Architectural Layout</h1>
+                <span id="active-domain-tag" class="stamp stamp-error">Architecture &amp; Interior Design</span>
+              </div>
+              <p id="active-project-meta" class="project-meta-line hidden"></p>
+            </div>
+
+            <div class="mode-tabs" role="tablist" aria-label="Workspace modes">
+              <button type="button" role="tab" id="mode-btn-radar" class="mode-tab active" aria-selected="true">
+                Radar &amp; Twin
+              </button>
+              <button type="button" role="tab" id="mode-btn-scope" class="mode-tab" aria-selected="false">
+                Scope Exchange
+              </button>
+              <button type="button" role="tab" id="mode-btn-readiness" class="mode-tab" aria-selected="false">
+                Readiness
+              </button>
+              <button type="button" role="tab" id="mode-btn-responsibilities" class="mode-tab" aria-selected="false">
+                Responsibilities
+              </button>
+              <button type="button" role="tab" id="mode-btn-agreement" class="mode-tab" aria-selected="false">
+                Agreement
+              </button>
+            </div>
+          </div>
+
+          <!-- Paste / Edit Client Message Box -->
+          <div class="message-ledger-box">
+            <div class="message-ledger-head">
+              <span class="section-kicker">Client Message</span>
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
+                <span id="vague-count-stamp" class="stamp stamp-warning hidden">0 vague phrases</span>
+                <button type="button" id="btn-toggle-msg-edit" class="btn btn-secondary btn-xs">
+                  Paste / Edit Message
+                </button>
+              </div>
+            </div>
+
+            <p id="pasted-message-box" class="message-body-text"></p>
+
+            <div id="message-edit-panel" class="message-edit-panel hidden">
+              <div class="scenario-bar">
+                <span class="section-kicker">Sample:</span>
+                <button type="button" class="btn btn-secondary btn-xs sample-load-btn" data-domain="Architecture &amp; Interior Design">Architecture</button>
+                <button type="button" class="btn btn-secondary btn-xs sample-load-btn" data-domain="Web &amp; Software">Web</button>
+                <button type="button" class="btn btn-secondary btn-xs sample-load-btn" data-domain="Creative &amp; Brand">Creative</button>
+              </div>
+              <textarea id="raw-message-editor" class="textarea" rows="3" placeholder="Paste any client brief, email, or chat snippet here..."></textarea>
+              <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:6px;">
+                <button type="button" id="btn-open-ai-from-msg" class="btn btn-ghost btn-xs">Configure AI Reader</button>
+                <div style="display:flex; gap:6px;">
+                  <button type="button" id="btn-cancel-msg-edit" class="btn btn-secondary btn-sm">Cancel</button>
+                  <button type="button" id="btn-analyze-msg" class="btn btn-primary btn-sm">Analyze Message</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MODE 1: EXPECTATION TWIN & DECISION REVERSIBILITY RADAR -->
+        <section id="center-mode-radar" class="reveal-panel" style="display:flex; flex-direction:column; gap:18px;">
+          <!-- Expectation Twin -->
+          <div class="sheet-card">
+            <div class="sheet-head">
+              <div>
+                <h2 class="sheet-title">Expectation Twin</h2>
+              </div>
+              <button type="button" id="btn-add-twin" class="btn btn-secondary btn-sm">+ Add Item</button>
+            </div>
+            <div id="twin-cards" class="twin-grid"></div>
+          </div>
+
+          <!-- Decision Reversibility Radar -->
+          <div class="sheet-card">
+            <div class="sheet-head">
+              <div>
+                <h2 class="sheet-title">Decision Reversibility Radar</h2>
+              </div>
+              <button type="button" id="btn-add-decision" class="btn btn-secondary btn-sm">+ Add Decision</button>
+            </div>
+
+            <div id="new-decision-form" class="message-ledger-box hidden">
+              <div class="form-row-2">
+                <input id="nd-title" class="input" type="text" placeholder="Decision title (e.g., Electrical conduit layout)">
+                <select id="nd-rev" class="select">
+                  <option value="low">Hard to Reverse (Decide Early)</option>
+                  <option value="medium">Medium Reversibility (Decide Soon)</option>
+                  <option value="high">Easy to Reverse (Can Decide Later)</option>
+                </select>
+              </div>
+              <div class="form-row-2">
+                <input id="nd-deps" class="input" type="text" placeholder="Downstream dependencies (comma separated)">
+                <input id="nd-deadline" class="input" type="text" placeholder="Target date (e.g., Dec 20, 2026)">
+              </div>
+              <div style="display:flex; justify-content:flex-end; gap:6px;">
+                <button type="button" id="btn-cancel-decision" class="btn btn-secondary btn-sm">Cancel</button>
+                <button type="button" id="btn-save-decision" class="btn btn-primary btn-sm">Add to Radar</button>
+              </div>
+            </div>
+
+            <div id="radar-cards" class="radar-list"></div>
+          </div>
+        </section>
+
+        <!-- MODE 2: SCOPE EXCHANGE SIMULATOR -->
+        <section id="center-mode-scope" class="reveal-panel hidden" style="display:flex; flex-direction:column; gap:18px;">
+          <div class="sheet-card">
+            <div class="sheet-head">
+              <div>
+                <h2 class="sheet-title">Scope Exchange Engine</h2>
+                <p id="scope-incoming-label" class="sheet-subtitle">Baseline 30 pts + Incoming Addition (+6 pts)</p>
+              </div>
+              <span id="scope-overflow-badge" class="font-mono tabular-nums" style="font-size:18px; font-weight:600; color:var(--color-error);">
+                36 / 30 pts
+              </span>
+            </div>
+
+            <!-- Deterministic Capacity Meter -->
+            <div style="display:flex; flex-direction:column; gap:6px;">
+              <div class="capacity-bar-track" aria-label="Capacity utilization bar">
+                <div id="scope-fill-base" class="capacity-bar-base" style="width:83%;"></div>
+                <div id="scope-fill-over" class="capacity-bar-over" style="width:17%;"></div>
+              </div>
+              <div class="capacity-legend">
+                <span id="scope-base-legend">Baseline Limit: 30 pts</span>
+                <span id="scope-overflow-note" style="color:var(--color-error); font-weight:600;">OVER CAPACITY BY +6 PTS — CHOOSE TRADE-OFF</span>
+              </div>
+            </div>
+
+            <!-- Baseline Deliverables & Incoming Request Inputs -->
+            <div class="scope-inputs-grid">
+              <div class="scope-box">
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <span class="section-kicker">Baseline Scope Items</span>
+                  <span id="scope-baseline-sum" class="stamp">30 pts total</span>
+                </div>
+                <div id="scope-baseline-list"></div>
+              </div>
+
+              <div class="scope-box">
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <span class="section-kicker">Incoming Change Request</span>
+                  <span class="stamp stamp-ai">Working Estimate</span>
+                </div>
+                <div class="field">
+                  <label for="incoming-title-input">Requested Item</label>
+                  <input id="incoming-title-input" class="input" type="text" value="Add Home Office / Study Nook">
+                </div>
+                <div class="form-row-2">
+                  <div class="field">
+                    <label for="incoming-pts-input">Effort Points (+)</label>
+                    <input id="incoming-pts-input" class="input tabular-nums" type="number" min="0" max="40" value="6">
+                  </div>
+                  <div class="field">
+                    <label for="baseline-cap-input">Baseline Capacity</label>
+                    <input id="baseline-cap-input" class="input tabular-nums" type="number" min="5" max="100" value="30">
+                  </div>
+                </div>
+                <div id="swap-picker-wrap" class="field">
+                  <label for="swap-item-select">Item to Swap / Defer (when Swap selected)</label>
+                  <select id="swap-item-select" class="select"></select>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4 Mandatory Trade-Off Choices -->
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              <span class="section-kicker">Choose Trade-Off</span>
+              <div id="scope-tradeoff-grid" class="tradeoff-grid"></div>
+            </div>
+
+            <!-- Save Versioned Scope Snapshot -->
+            <div class="snapshot-bar">
+              <div style="min-width:0; flex:1;">
+                <p id="scope-version-preview" style="margin:0; font-family:var(--font-headline); font-size:16px; font-weight:600;">
+                  v2 Proposed: Swap Scope Item
+                </p>
+                <p id="scope-version-sub" style="margin:3px 0 0; font-size:13px; color:var(--color-on-surface-subtle);">
+                  Keeps v1 Baseline intact.
+                </p>
+              </div>
+              <button type="button" id="btn-save-snapshot" class="btn btn-primary">
+                Save Scope Snapshot
+              </button>
+            </div>
+
+            <!-- Versioned Scope Snapshots -->
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              <span class="section-kicker">Saved Scope Versions</span>
+              <div id="scope-snapshots-row" class="snapshots-grid"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MODE 4: CLIENT READINESS SIMULATOR -->
+        <section id="center-mode-readiness" class="reveal-panel hidden" style="display:flex; flex-direction:column; gap:18px;">
+          <div class="sheet-card">
+            <div class="sheet-head">
+              <div>
+                <h2 class="sheet-title">Client Readiness Simulator</h2>
+              </div>
+              <span id="readiness-status-badge" class="stamp stamp-warning">Partially Ready</span>
+            </div>
+
+            <div class="scope-inputs-grid">
+              <div class="scope-box">
+                <div style="display:flex; justify-content:space-between; align-items:baseline;">
+                  <span class="section-kicker">Readiness Score</span>
+                  <span id="readiness-count" class="font-mono" style="font-size:12px; color:var(--color-on-surface-muted);">0 of 0 ready</span>
+                </div>
+                <p id="readiness-score" class="kpi-value tabular-nums">60%</p>
+                <div class="capacity-bar-track">
+                  <div id="readiness-bar" class="capacity-bar-base" style="width:60%;"></div>
+                </div>
+              </div>
+
+              <div class="scope-box">
+                <span class="section-kicker">Project Impact</span>
+                <p id="readiness-impact" style="margin:0; font-size:13px; color:var(--color-on-surface-subtle);"></p>
+              </div>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="section-kicker">Preparation Checklist</span>
+              <button type="button" id="btn-add-readiness" class="btn btn-secondary btn-xs">+ Add Item</button>
+            </div>
+            <div id="new-readiness-form" class="message-ledger-box hidden">
+              <div class="form-row-2">
+                <input id="nrd-title" class="input" type="text" placeholder="Preparation item (e.g., Floor plan CAD file)">
+                <input id="nrd-due" class="input" type="text" placeholder="Due date (e.g., Dec 16, 2026)">
+              </div>
+              <div style="display:flex; justify-content:flex-end; gap:6px;">
+                <button type="button" id="btn-cancel-readiness" class="btn btn-secondary btn-sm">Cancel</button>
+                <button type="button" id="btn-save-readiness" class="btn btn-primary btn-sm">Add Item</button>
+              </div>
+            </div>
+            <div id="readiness-checklist" class="checklist-list"></div>
+          </div>
+        </section>
+
+        <!-- MODE 5: RESPONSIBILITY DEBT METER -->
+        <section id="center-mode-responsibilities" class="reveal-panel hidden" style="display:flex; flex-direction:column; gap:18px;">
+          <div class="sheet-card">
+            <div class="sheet-head">
+              <h2 class="sheet-title">Responsibility Debt</h2>
+              <button type="button" id="btn-add-resp" class="btn btn-secondary btn-xs">+ Add Task</button>
+            </div>
+            <div id="new-resp-form" class="message-ledger-box hidden">
+              <div class="form-row-2">
+                <input id="nrs-task" class="input" type="text" placeholder="Task title">
+                <select id="nrs-owner" class="select">
+                  <option value="client">Client Responsibility</option>
+                  <option value="freelancer">Freelancer Responsibility</option>
+                </select>
+              </div>
+              <div class="form-row-2">
+                <input id="nrs-dep" class="input" type="text" placeholder="Blocks / dependency (optional)">
+                <input id="nrs-due" class="input" type="text" placeholder="Due date (e.g., Dec 18, 2026)">
+              </div>
+              <div style="display:flex; justify-content:flex-end; gap:6px;">
+                <button type="button" id="btn-cancel-resp" class="btn btn-secondary btn-sm">Cancel</button>
+                <button type="button" id="btn-save-resp" class="btn btn-primary btn-sm">Add Task</button>
+              </div>
+            </div>
+
+            <div class="kpi-grid-4">
+              <div class="kpi-tile">
+                <span class="section-kicker">Total</span>
+                <p id="resp-total" class="kpi-value tabular-nums">0</p>
+              </div>
+              <div class="kpi-tile">
+                <span class="section-kicker">Completed</span>
+                <p id="resp-done" class="kpi-value tabular-nums" style="color:var(--color-success);">0</p>
+              </div>
+              <div class="kpi-tile">
+                <span class="section-kicker">Pending</span>
+                <p id="resp-pending" class="kpi-value tabular-nums" style="color:var(--color-warning);">0</p>
+              </div>
+              <div class="kpi-tile">
+                <span class="section-kicker">Blocking</span>
+                <p id="resp-blocking" class="kpi-value tabular-nums" style="color:var(--color-error);">0</p>
+              </div>
+            </div>
+
+            <div class="resp-grid">
+              <div class="resp-col">
+                <span class="section-kicker">Client Responsibilities</span>
+                <div id="resp-client-list" class="resp-col"></div>
+              </div>
+              <div class="resp-col">
+                <span class="section-kicker">Freelancer Responsibilities</span>
+                <div id="resp-freelancer-list" class="resp-col"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MODE 6: OVERVIEW & AGREEMENT HISTORY -->
+        <section id="center-mode-agreement" class="reveal-panel hidden" style="display:flex; flex-direction:column; gap:18px;">
+          <div class="sheet-card">
+            <div class="sheet-head">
+              <h2 class="sheet-title">Project Reality Overview</h2>
+            </div>
+
+            <div class="kpi-grid-4">
+              <div class="kpi-tile">
+                <span class="section-kicker">Readiness</span>
+                <p id="ov-readiness" class="kpi-value tabular-nums">0%</p>
+              </div>
+              <div class="kpi-tile">
+                <span class="section-kicker">Decisions</span>
+                <p id="ov-decisions" class="kpi-value tabular-nums">0/0</p>
+              </div>
+              <div class="kpi-tile">
+                <span class="section-kicker">Open Debt</span>
+                <p id="ov-debt" class="kpi-value tabular-nums">0</p>
+              </div>
+              <div class="kpi-tile">
+                <span class="section-kicker">Workload</span>
+                <p id="ov-scope" class="kpi-value tabular-nums">100%</p>
+              </div>
+            </div>
+
+            <div id="ov-health-bars" class="health-bars"></div>
+          </div>
+
+          <div class="sheet-card">
+            <div class="sheet-head">
+              <h2 class="sheet-title">Agreement History</h2>
+            </div>
+            <div class="history-grid">
+              <div id="agreement-timeline-list" class="resp-col"></div>
+              <aside id="agreement-inspector" class="scope-box"></aside>
+            </div>
+          </div>
+        </section>
+
+        <!-- ZONE 3: BOTTOM DOCKED REPLY COMPOSER -->
+        <section class="reply-dock" aria-label="Freelancer reply composer">
+          <div class="reply-head">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+              <span class="stamp stamp-success">REPLY COMPOSER</span>
+            </div>
+            <div class="reply-actions">
+              <span id="reply-copy-status" class="font-mono" style="font-size:11.5px; color:var(--color-primary);"></span>
+              <button type="button" id="btn-refresh-reply" class="btn btn-secondary btn-sm">
+                Refresh Draft
+              </button>
+              <button type="button" id="btn-polish-reply" class="btn btn-secondary btn-sm">
+                Polish with AI
+              </button>
+              <button type="button" id="btn-copy-reply" class="btn btn-primary btn-sm">
+                Copy Reply
+              </button>
+            </div>
+          </div>
+          <textarea id="reply-composer-textarea" class="textarea" rows="5"></textarea>
+        </section>
+      </main>
+
+      <!-- ZONE 4: RIGHT PANEL (Live Signals & Scoped AI Agent) -->
+      <aside id="right-sidebar" class="sidebar-right" aria-label="Live signals and scoped Co-Pilot">
+        <div class="sidebar-scroll">
+          <!-- Top Section: Live Project Signals -->
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <div style="display:flex; align-items:center; justify-content:space-between;">
+              <h2 style="margin:0; font-size:14px; font-weight:600;">Live Signals</h2>
+            </div>
+
+            <div class="signal-tabs" role="tablist" aria-label="Signal categories">
+              <button type="button" id="sig-tab-unclear" class="signal-tab active" data-tab="unclear">Unclear (0)</button>
+              <button type="button" id="sig-tab-inputs" class="signal-tab" data-tab="inputs">Blockers (0)</button>
+              <button type="button" id="sig-tab-open" class="signal-tab" data-tab="open">Decisions (0)</button>
+            </div>
+
+            <div id="signals-feed-list" class="signals-list"></div>
+          </div>
+
+          <!-- Bottom Section: Scoped AI Agent ("Alignment Co-Pilot") -->
+          <div class="copilot-section">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+              <h2 style="margin:0; font-size:14px; font-weight:600;">Alignment Co-Pilot</h2>
+              <span id="copilot-scope-badge" class="stamp stamp-ai hidden">Thread-Scoped</span>
+              <button type="button" id="btn-copilot-connect-ai" class="btn btn-secondary btn-xs hidden" aria-hidden="true">Gemini</button>
+            </div>
+
+            <div class="guardrail-banner">
+              AI suggests • Human approves
+            </div>
+
+            <div class="chip-grid">
+              <button type="button" class="chip-btn copilot-chip" data-kind="questions">Client questions</button>
+              <button type="button" class="chip-btn copilot-chip" data-kind="v1">Smaller v1</button>
+              <button type="button" class="chip-btn copilot-chip" data-kind="assumptions">Assumptions</button>
+              <button type="button" class="chip-btn copilot-chip" data-kind="tradeoff">Trade-off</button>
+            </div>
+
+            <div id="copilot-output-box" class="copilot-output">
+              <span id="copilot-origin-tag" class="stamp stamp-ai hidden" style="align-self:flex-start;">AI Suggestion</span>
+              <p id="copilot-suggestion-text" style="margin:0; font-size:12.5px; line-height:18px; color:var(--color-on-surface);"></p>
+              <div style="display:flex; gap:6px;">
+                <button type="button" id="btn-copilot-insert" class="btn btn-primary btn-sm" style="flex:1;">Insert into Reply</button>
+                <button type="button" id="btn-copilot-apply" class="btn btn-secondary btn-sm" style="flex:1;">Apply</button>
+              </div>
+            </div>
+
+            <form id="copilot-prompt-form" class="copilot-prompt-row">
+              <input id="copilot-input" class="input" type="text" placeholder="Ask Co-Pilot..." style="font-size:12.5px; padding:7px 10px;">
+              <button type="submit" class="btn btn-primary btn-sm">Ask</button>
+            </form>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- NEW CLIENT REQUEST MODAL -->
+  <div id="new-client-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="new-client-modal-title">
+    <div class="modal-card reveal-panel">
+      <div style="display:flex; align-items:center; justify-content:space-between;">
+        <h2 id="new-client-modal-title" class="sheet-title">New Client Request</h2>
+        <button type="button" id="btn-fill-sample-client" class="btn btn-secondary btn-xs">Fill Sample</button>
+      </div>
+
+      <form id="new-client-form" class="form-stack">
+        <div class="form-row-2">
+          <div class="field">
+            <label for="nc-name">Client Name</label>
+            <input id="nc-name" class="input" type="text" required placeholder="e.g., Vikram Rao">
+          </div>
+          <div class="field">
+            <label for="nc-project">Project Title</label>
+            <input id="nc-project" class="input" type="text" required placeholder="e.g., Cafe Interior Fit-Out">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="nc-capacity">Baseline Capacity (pts)</label>
+          <input id="nc-capacity" class="input tabular-nums" type="number" min="10" max="100" value="30" required>
+        </div>
+
+        <div class="field">
+          <label for="nc-message">Paste Raw Client Message</label>
+          <textarea id="nc-message" class="textarea" rows="3" required placeholder="Paste client notes, email, or chat message..."></textarea>
+        </div>
+
+        <div style="display:flex; justify-content:flex-end; gap:8px; padding-top:4px;">
+          <button type="button" id="btn-cancel-new-client" class="btn btn-secondary">Cancel</button>
+          <button type="submit" id="btn-submit-new-client" class="btn btn-primary">Create &amp; Analyze</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- GEMINI & AI INTEGRATION MODAL -->
+  <div id="ai-settings-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="ai-settings-title">
+    <div class="modal-card reveal-panel">
+      <div style="display:flex; align-items:center; justify-content:space-between;">
+        <h2 id="ai-settings-title" class="sheet-title">Gemini AI Integration</h2>
+        <span class="stamp stamp-ai">Browser-Local Key</span>
+      </div>
+      <p style="margin:0; font-size:13px; color:var(--color-on-surface-subtle);">
+        Connect Google Gemini directly from your browser to analyze client messages, run Alignment Co-Pilot, and polish reply drafts. Get a key from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);">aistudio.google.com/apikey</a>.
+      </p>
+      <form id="ai-settings-form" class="form-stack">
+        <div class="field">
+          <label for="ai-provider">AI Provider</label>
+          <select id="ai-provider" class="select">
+            <option value="gemini">Google Gemini API (Recommended)</option>
+            <option value="openai">OpenAI / Groq / OpenRouter API</option>
+            <option value="ollama">Local Ollama (http://localhost:11434)</option>
+            <option value="local">Local Smart Rules (Offline, No Key)</option>
+          </select>
+        </div>
+        <div id="ai-live-fields" class="form-stack">
+          <div class="field" id="ai-key-wrap">
+            <label for="ai-api-key">Gemini / API Key</label>
+            <input id="ai-api-key" class="input" type="password" placeholder="AIza... (saved only in localStorage)">
+          </div>
+          <div class="form-row-2">
+            <div class="field">
+              <label for="ai-model">Model</label>
+              <input id="ai-model" class="input" type="text" placeholder="gemini-2.5-flash">
+            </div>
+            <div class="field" id="ai-endpoint-wrap">
+              <label for="ai-endpoint">Endpoint URL</label>
+              <input id="ai-endpoint" class="input" type="text" placeholder="https://api.openai.com/v1/chat/completions">
+            </div>
+          </div>
+          <div id="gemini-model-chips" style="display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
+            <span class="section-kicker">Presets:</span>
+            <button type="button" class="btn btn-secondary btn-xs gemini-model-preset" data-model="gemini-2.5-flash">gemini-2.5-flash</button>
+            <button type="button" class="btn btn-secondary btn-xs gemini-model-preset" data-model="gemini-2.5-pro">gemini-2.5-pro</button>
+            <button type="button" class="btn btn-secondary btn-xs gemini-model-preset" data-model="gemini-2.0-flash">gemini-2.0-flash</button>
+          </div>
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <button type="button" id="btn-test-ai" class="btn btn-secondary btn-sm">Test Connection</button>
+            <span id="ai-test-status" class="font-mono" style="font-size:11.5px; color:var(--color-on-surface-subtle);"></span>
+          </div>
+        </div>
+        <div style="display:flex; justify-content:flex-end; gap:8px; padding-top:4px;">
+          <button type="button" id="btn-cancel-ai-settings" class="btn btn-secondary">Close</button>
+          <button type="submit" id="btn-save-ai-settings" class="btn btn-primary">Refresh Status</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/state.js"></script>
+  <script src="js/rules.js"></script>
+  <script src="js/ai-copilot.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

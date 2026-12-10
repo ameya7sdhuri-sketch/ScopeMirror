@@ -1,0 +1,13 @@
+{
+  "name": "scopemirror",
+  "version": "1.0.0",
+  "description": "ScopeMirror — Project Reality Engine with Express + Gemini API + Deterministic Rule Fallback",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1"
+  }
+}
